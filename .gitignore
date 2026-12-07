@@ -1,0 +1,16 @@
+# Dataset e kit da disciplina: não redistribuir
+PathoShift-CRC-images/
+PathoShift-CRC-KIT/
+*.tif
+*.tiff
+
+# Ambiente Python e arquivos que o código recria
+.venv/
+venv/
+__pycache__/
+*.pyc
+projeto/outputs/cache/
+
+# Sistema
+.DS_Store
+Thumbs.db
